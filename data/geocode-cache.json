@@ -310,5 +310,9 @@
  "256 Centennial Park Rd, Toronto, ON": {
   "lat": 43.6574808,
   "lon": -79.5869054
+ },
+ "454 Avenue Rd, Toronto, ON": {
+  "lat": 43.6848281,
+  "lon": -79.4017976
  }
 }
